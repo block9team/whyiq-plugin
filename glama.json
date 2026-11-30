@@ -1,0 +1,31 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "WhyIQ CRO & AI Visibility Autopilot",
+  "description": "Measure weekly AI visibility across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Claude. Audit 50-visitor landing page clarity and CTA Pull, and apply guarded fixes with 1-click rollback.",
+  "author": "WhyIQ",
+  "license": "MIT",
+  "homepage": "https://www.whyiq.ai/mcp",
+  "documentation": "https://www.whyiq.ai/docs/autopilot",
+  "repository": "https://github.com/block9team/whyiq-plugin",
+  "transport": ["streamable-http", "stdio"],
+  "remoteUrl": "https://www.whyiq.ai/api/mcp",
+  "auth": {
+    "type": "oauth2.1",
+    "authorizationServerMetadata": "https://www.whyiq.ai/.well-known/oauth-authorization-server",
+    "protectedResourceMetadata": "https://www.whyiq.ai/.well-known/oauth-protected-resource"
+  },
+  "packages": [
+    {
+      "registry": "npm",
+      "name": "whyiq-mcp",
+      "command": "npx -y whyiq-mcp"
+    }
+  ],
+  "environmentVariables": [
+    {
+      "name": "WHYIQ_MCP_URL",
+      "description": "Optional override for the WhyIQ remote MCP endpoint (defaults to https://www.whyiq.ai/api/mcp).",
+      "required": false
+    }
+  ]
+}

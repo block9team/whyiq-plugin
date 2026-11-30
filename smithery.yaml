@@ -1,0 +1,21 @@
+# Smithery.ai listing configuration for WhyIQ CRO & AI Visibility Autopilot
+startCommand:
+  type: http
+  url: https://www.whyiq.ai/api/mcp
+name: WhyIQ CRO & AI Visibility Autopilot
+description: >-
+  Measure weekly AI visibility across ChatGPT, Perplexity, Google AI Overviews,
+  Google AI Mode, Gemini, and Claude. Audit 50-visitor landing page clarity and
+  CTA Pull, and ship guarded fixes with Honesty Gate and 1-click rollback.
+homepage: https://www.whyiq.ai/mcp
+icon: https://www.whyiq.ai/android-chrome-512x512.png
+tools:
+  - whyiq_open_workspace
+  - whyiq_get_site_overview
+  - whyiq_inspect_radar_intelligence
+  - whyiq_inspect_visitor_simulation
+  - whyiq_list_autopilot_fixes
+  - whyiq_prepare_fix_bundle
+  - whyiq_verify_and_record_fix
+  - whyiq_rollback_fix
+  - whyiq_configure_switchboard

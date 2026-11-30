@@ -48,9 +48,22 @@ Once signed in, try asking your assistant:
 - `Inspect my 50-visitor simulation to see why visitors hesitate on our hero and pricing`
 - `Show which competitors beat us on buyer questions in AI Radar this week and stage a fix`
 
-## What Is Included (`v1.1.1`)
+## Interactive MCP App Workspace (`v1.3.0`)
 
-- **MCP Server (`whyiq_whyiq` / `whyiq`):** Remote Streamable HTTP connection to `https://www.whyiq.ai/api/mcp` exposing 8 tools:
+Supported MCP App hosts (Claude, ChatGPT, VS Code, Cursor, Antigravity) render the live interactive WhyIQ Workspace directly inside chat (`ui://whyiq/workspace.html`):
+
+| View | Preview |
+| --- | --- |
+| Executive Overview & Honesty Gate Push | ![WhyIQ Overview](assets/screenshots/01-overview.png) |
+| AI Radar Across 5 Engines & Rival Losses | ![WhyIQ AI Radar](assets/screenshots/02-ai-radar.png) |
+| 50-Visitor Behavioral CRO & CTA Pull | ![WhyIQ Page Scanner](assets/screenshots/03-visitor-cro.png) |
+| Guarded Fix Queue & Protected Citations | ![WhyIQ Fixes Queue](assets/screenshots/04-fixes-honesty-gate.png) |
+| Verified Ledger & 1-Click Rollback | ![WhyIQ Undo Ledger](assets/screenshots/05-shipped-undo.png) |
+
+## What Is Included (`v1.3.0`)
+
+- **MCP Server (`whyiq_whyiq` / `whyiq`):** Remote Streamable HTTP connection to `https://www.whyiq.ai/api/mcp` and VS Code / Open VSX extension (`whyiq.whyiq`) exposing:
+  - `whyiq_open_workspace` (Interactive SEP-1865 Workspace UI)
   - `whyiq_get_site_overview`
   - `whyiq_inspect_radar_intelligence`
   - `whyiq_inspect_visitor_simulation`
