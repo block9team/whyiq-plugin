@@ -31,5 +31,16 @@
       "type": "streamable-http",
       "url": "https://www.whyiq.ai/api/mcp"
     }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "whyiq-mcp",
+      "version": "1.3.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
   ]
 }
