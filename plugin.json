@@ -15,5 +15,7 @@
   },
   "homepage": "https://www.whyiq.ai/mcp",
   "repository": "https://github.com/block9team/whyiq-plugin",
+  "license": "MIT",
+  "keywords": ["cro", "aeo", "geo", "ai-visibility", "seo", "mcp"],
   "disabled": false
 }
