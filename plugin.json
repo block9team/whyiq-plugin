@@ -1,7 +1,7 @@
 {
   "name": "whyiq",
   "displayName": "WhyIQ",
-  "version": "1.3.6",
+  "version": "1.3.7",
   "description": "CRO, SEO, AEO, and AI visibility workflows on live WhyIQ data. Predict landing page Clarity, CTA Pull, and on-page AI readiness with 50 simulated buyer personas. Measure weekly AI Radar visibility across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Claude, and apply guarded 1-click code fixes.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
@@ -16,6 +16,13 @@
   "homepage": "https://www.whyiq.ai/mcp",
   "repository": "https://github.com/block9team/whyiq-plugin",
   "license": "MIT",
-  "keywords": ["cro", "aeo", "geo", "ai-visibility", "seo", "mcp"],
+  "keywords": [
+    "cro",
+    "aeo",
+    "geo",
+    "ai-visibility",
+    "seo",
+    "mcp"
+  ],
   "disabled": false
 }
